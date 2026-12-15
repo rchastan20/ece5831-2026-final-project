@@ -27,7 +27,7 @@
 - Show US traffic sign classification metrics
 
 ## Content Within Folder "gtsrb_data/"
-- Official GTSRB 
+- Official GTSRB Training and Test Dataset
 - Download GTSRB from Google Drive: https://drive.google.com/file/d/1nKGlu6RSF4LJ0lK2RR7s1153yj40myGb/view?usp=sharing
 - Extract a folder from `gtsrb_data.zip` named `gtsrb_data/`
 - Place this folder into the same location as `final-project.ipynb`
