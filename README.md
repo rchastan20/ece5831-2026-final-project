@@ -1,6 +1,7 @@
 # ECE-5831 2026 Final Project - Traffic Sign Classification with a Convolutional Neural Network
 
-A lightweight convolutional neural network (CNN), built with TensorFlow/Keras, that classifies the 43 traffic sign classes of the German Traffic Sign Recognition Benchmark (GTSRB). The project compares eight model configurations, evaluates the final model once on the official GTSRB test set, and tests it on digital images of U.S. traffic signs.
+- A lightweight convolutional neural network (CNN), built with TensorFlow/Keras, that classifies the 43 traffic sign classes of the German Traffic Sign Recognition Benchmark (GTSRB). 
+- The project compares eight model configurations, evaluates the final model once on the official GTSRB test set, and tests it on digital images of U.S. traffic signs.
 
 **Author:** Raymond Chastang
 
@@ -25,22 +26,27 @@ A lightweight convolutional neural network (CNN), built with TensorFlow/Keras, t
 - Test US traffic sign classification against final model
 - Show US traffic sign classification metrics
 
-## Content Within Folder "us_traffic_signs/"
-- 23 different digital US traffic sign images
-- Place this folder in same location as `final-project.ipynb`
-
 ## Content Within Folder "gtsrb_data/"
 - Official GTSRB 
 - Download GTSRB from Google Drive: https://drive.google.com/file/d/1nKGlu6RSF4LJ0lK2RR7s1153yj40myGb/view?usp=sharing
 - Extract a folder from `gtsrb_data.zip` named `gtsrb_data/`
 - Place this folder into the same location as `final-project.ipynb`
 
+## Content Within Folder "us_traffic_signs/"
+- 23 different digital US traffic sign images
+- Place this folder in same location as `final-project.ipynb`
+- Also available from Google Drive: https://drive.google.com/drive/folders/1gBTHrqJZi2vgAbBhug18vuWU0jF3nk0I?usp=sharing
+
+## Project Report and Presentation Download
+- Report via Google Drive: https://drive.google.com/file/d/1hckF6HXtbga_ZfJHJ8ccrQtUvlzPa1WO/view?usp=sharing
+- Presentation via Google Drive: https://docs.google.com/presentation/d/1cYabcLcOcTd1vc_jr_vHv8W3sRH6-OnE/edit?usp=sharing&ouid=110348539648721635286&rtpof=true&sd=true
+
 ## Results
 
 | Model | Validation accuracy | Test accuracy | Test macro F1 | Test loss |
 |---|---|---|---|---|
-| Baseline CNN | 96.97% | 95.18% | 0.921 | 0.339 |
-| **Final model (light augmentation)** | **97.54%** | **95.58%** | **0.931** | **0.218** |
+| Baseline Model | 96.97% | 95.18% | 0.921 | 0.339 |
+| **Final Model (Light Augmentation)** | **97.54%** | **95.58%** | **0.931** | **0.218** |
 
 Key findings:
 
